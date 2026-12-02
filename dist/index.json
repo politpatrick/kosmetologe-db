@@ -9215,7 +9215,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/ascorbinsaeure.md",
       "verweise_von": [
         "begriff:antioxidans",
@@ -9294,7 +9294,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/azelainsaeure.md",
       "verweise_von": [
         "haut:melasma",
@@ -10139,7 +10139,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-18",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/exosomen.md",
       "verweise_von": []
     },
@@ -10510,7 +10510,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-25",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/hyaluronsaeure.md",
       "verweise_von": [
         "begriff:humectant",
@@ -10648,7 +10648,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/isothiazolinone.md",
       "verweise_von": [
         "begriff:konservierungsmittel",
@@ -10794,7 +10794,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/kojisaeure.md",
       "verweise_von": [
         "haut:melasma",
@@ -11923,7 +11923,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-02",
+      "aktualisiert": "2026-12-02",
       "pruefen_bis": "2027-05-01",
       "verwandt": [
         "wirkstoff:retinyl-acetat",
@@ -12594,7 +12594,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-25",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/tranexamsaeure.md",
       "verweise_von": [
         "haut:melasma"

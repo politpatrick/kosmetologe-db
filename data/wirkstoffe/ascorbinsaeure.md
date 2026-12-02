@@ -14,7 +14,7 @@ quellen:
 - {id: 'quelle:pubmed'}
 - {id: quelle:springer-lexikon-kosmetik, fundstelle: "Stichwort „Ascorbic Acid“, „Vitamin C“"}
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-02'
 ---
 Stand: 2026-10-23. Impact: hoch (viel beworbener Wirkstoff). Evidenzstufe: moderat (kleine RCTs, systematisches Review). Siehe auch wirkstoff:ethyl-ascorbinsaeure.
 
@@ -36,3 +36,4 @@ Abruf über PubMed (According to PubMed): Correia & Magina 2023 (DOI oben).
 
 ## Änderungslog
 - 2026-10-23: recherchiert, ersetzt Literaturstub.
+- 2026-12-02: Wasserfreie Wachs-Öl-Grundlage mit gemahlener L-Ascorbinsäure bis 40 %: bei 50 °C nach vier Wochen noch rund 94 % Gehalt; Freisetzung an einer synthetischen Membran (Strat-M) stieg, wenn vorher ein wässriges Tonic aufgetragen wurde. Klinisch nur 15 Personen über vier Wochen ohne Kontrollgruppe (Helligkeit, Pigment-, Falten- und Porenfläche per 3D-Bildanalyse verbessert). **Herstellernah** (LG Household & Health Care). Formulierungsbefund, Wirksamkeitsevidenz schwach; Gesamtbewertung moderat unverändert. [Wahrscheinlich] Pharmaceutics 2026;18(11):1385, PMID 43093669, doi:10.3390/pharmaceutics18111385.

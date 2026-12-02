@@ -18,7 +18,7 @@ quellen:
 - {id: 'quelle:springer-lexikon-kosmetik', fundstelle: Stichwort Hyaluronsäure}
 - {id: 'quelle:pubmed'}
 status: entwurf
-aktualisiert: '2026-11-25'
+aktualisiert: '2026-12-02'
 ---
 Stand: 2026-10-23. Impact: mittel (sehr verbreitet, Marketing stärker als Evidenz). Evidenzstufe: schwach bis moderat (topisch: kleine, kurze, oft herstellergesponserte Studien).
 
@@ -45,6 +45,8 @@ Abruf über PubMed (According to PubMed): Gürtler 2026, Pellacani 2025 (DOI obe
 - 2026-10-23: recherchiert, ersetzt Literaturstub.
 - 2026-11-25: Topisches Serum mit vernetzter Hyaluronsäure (RHA Serum): Hautexplantate plus Split-Face-Studie mit 22 Frauen über 56 Tage gegen eine Placebocreme; im Ultraschall höhere Dermisdichte und Epidermisdicke, laut Bildanalyse weniger Falten. **Herstellernah** (zwei Autorinnen bzw. Autoren bei Teoxane). Sehr kleine Studie, Placebo ist eine andere Grundlage. Evidenz schwach bis moderat, Bewertung unverändert. [Wahrscheinlich] J Cosmet Dermatol 2026;25(7):e71065, PMID 43047163, doi:10.1111/jocd.71065.
 - 2026-11-25: Post-hoc-Subanalyse von 12 Frauen in der Menopause: Hyaluronsäure-Serum mit weiteren Wirkstoffen (u. a. Pro-Xylane, Glycyrrhizinat) zusammen mit einer Filler-Injektion; Elastizität nach 56 Tagen besser. Keine Kontrollgruppe, Beitrag des Serums nicht von der Injektion trennbar. **Herstellernah** (L'Oréal, SkinCeuticals). Evidenz schwach. [Wahrscheinlich] Dermatol Surg 2026, PMID 43062206, doi:10.1097/DSS.0000000000005468.
+- 2026-12-02: Randomisierte, doppelblinde Pilotstudie an 17 Frauen nach der Menopause ohne Hormonersatz: Hyaluronsäure-Serum zweimal täglich sechs Wochen am Unterarm gegen ein unbehandeltes Feld derselben Person; in Stanzbiopsien mehr sulfatierte Glykosaminoglykane und Keratansulfat in der Dermis. Nur Biomarker, keine klinischen Endpunkte, Kontrolle unbehandelt statt Vehikel, Unterarm statt Gesicht. **Herstellernah** (L'Oréal, SkinCeuticals). Evidenz schwach, Bewertung unverändert. [Wahrscheinlich] Dermatol Surg 2026, PMID 43116956, doi:10.1097/DSS.0000000000005464.
+- 2026-12-02: Offene, unkontrollierte Studie mit 40 Personen: auflösbare Mikronadel-Pflaster aus vernetzter Hyaluronsäure an drei Nächten unter dem Auge und am Arm; Hautfeuchte etwa 10 % höher, Glättung und Elastizitätsmaß verbessert, zugleich vorübergehend rund 17 % höherer TEWL, den die Autorinnen und Autoren selbst als Grund zur Vorsicht nennen. Mikronadeln durchdringen die Hornschicht, daher nicht mit einem klassischen topischen Produkt gleichzusetzen. Evidenz schwach. [Wahrscheinlich] Skin Pharmacol Physiol 2026, PMID 43109753, doi:10.1159/spp/aetag012.
 
 ## Ergänzende Notizen (Erstbefüllung)
 Bei sehr trockener Umgebungsluft mit okklusiven Bestandteilen kombinieren, damit gebundenes Wasser nicht wieder verdunstet.
