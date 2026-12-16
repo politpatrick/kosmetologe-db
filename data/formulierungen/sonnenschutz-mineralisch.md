@@ -29,8 +29,9 @@ quellen:
   fundstelle: Kap. 12.1–12.2, S. 251–252
 - id: quelle:springer-lexikon-kosmetik
   fundstelle: "Stichwort „Decksubstanzen“"
-status: entwurf
-aktualisiert: '2026-10-28'
+status: geprueft
+geprueft_am: '2026-12-16'
+aktualisiert: '2026-12-16'
 ---
 ## Einordnung
 Organische Filter absorbieren bestimmte Wellenlängen. Anorganische Partikel absorbieren und streuen UV-Strahlung
