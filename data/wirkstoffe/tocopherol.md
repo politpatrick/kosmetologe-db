@@ -35,7 +35,7 @@ quellen:
 - id: quelle:pubmed
   fundstelle: Recherche 2026-10-28
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-16'
 ---
 ## Einordnung
 Sammelbezeichnung für mehrere Tocopherole; die höchste biologische Aktivität hat RRR-α-Tocopherol.
@@ -57,4 +57,5 @@ Evidenz `schwach`, Impact `mittel`. Schwach für Wirksamkeitsaussagen; ein klein
 Nur Abstracts gelesen; keine SCCS-Prüfung in diesem Lauf.
 
 ## Änderungslog
+- 2026-12-16: Sonnenschutz LSF 100+ mit Mutterkraut-Extrakt und Vitamin E: In-vitro weniger reaktive Sauerstoffspezies nach langwelligem UVA und blauem Licht; offene klinische Studie mit 22 Frauen (Hauttyp III bis IV) am Rücken, 60 % weniger Pigmentierung nach 380 bis 420 nm gegenüber einem getönten Vergleichsprodukt. Der Anteil von Vitamin E am Effekt ist nicht isoliert (Filtersystem unterscheidet sich). Markenname des Filtersystems im Abstract, Interessenkonflikte dort nicht angegeben. Evidenz für Vitamin E allein unverändert. [Wahrscheinlich] J Drugs Dermatol 2026, PMID 43123812, doi:10.36849/JDD.895402.
 - 2026-10-28: Eintrag aus Ellsässer angelegt; am selben Tag PubMed-Recherche ergänzt, Evidenz und Impact gesetzt.

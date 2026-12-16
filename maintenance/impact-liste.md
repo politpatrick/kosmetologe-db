@@ -14,7 +14,7 @@ Bewertungskriterien: Evidenzstufe (stark / moderat / schwach / keine, gemäß Pr
 | Niacinamid / Nicotinamid | niacinamid.md | stark (topisch, Barriere/Pigment); oral: stark für Keratinozytenkarzinom-Prävention | J Skin Cancer 2026 | hoch |
 | Azelainsäure | azelainsaeure.md | stark (Rosacea, Akne, Melasma; Systematic Review 43 RCTs) | J Cosmet Dermatol 2023 | hoch (Arzneimittel; Kosmetik-Übertragbarkeit offen) |
 | Tranexamsäure (topisch / Aesthetic) | tranexamsaeure.md | schwach bis moderat (Melasma; Perioperativ-Daten) | Medicine 2026 | mittel |
-| 3-O-Ethyl-L-Ascorbinsäure | ethyl-ascorbinsaeure.md | schwach (nur In-vitro) | Acta Biochim Pol 2026 | mittel |
+| 3-O-Ethyl-L-Ascorbinsäure | ethyl-ascorbinsaeure.md | schwach für Wirksamkeit (nur In-vitro); Sicherheit: Fallserie mit 35 Kontaktallergien (Spanien, PubMed-Abstract, 2026-12-16) | Contact Dermatitis 2026 | hoch (seit 2026-12-16, vorher mittel: Sensibilisierung) |
 | Exosomen (topisch) | exosomen.md | schwach (Scoping Review: wenig Humandaten; erste vehikelkontrollierte Split-Face-Pilotstudie nach Laser mit humanem Material, PubMed-Abstract, 2026-12-02) | Lasers Surg Med 2026 | mittel (Marketing-Hype-Risiko hoch) |
 | Alpha-Hydroxysäuren (AHA) | aha.md | moderat bis schwach; UV-Sensitivität belegt (SCCNFP 2004) | Lasers Surg Med 2026 | mittel (Grenzwertkonflikt Lehrbücher) |
 | Triclosan | triclosan.md | Sicherheitsdaten überwiegend Umwelt/Tier/Querschnitt | Environ Toxicol 2026 | mittel (VO (EU) 2024/996) |
