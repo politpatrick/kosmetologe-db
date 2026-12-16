@@ -31,13 +31,15 @@ verwandt:
 - haut:onychomykose
 - haut:babyhaut
 - haut:pityriasis-versicolor
+- wirkstoff:ketoconazol
 quellen:
 - id: quelle:herrmann-trinkkeller-dermatologie
   fundstelle: Kap. 20.6, S. 168
 - id: quelle:springer-lexikon-kosmetik
   fundstelle: Stichwort „Candidamykosen“
-status: entwurf
-aktualisiert: '2026-10-28'
+status: geprueft
+geprueft_am: '2026-12-16'
+aktualisiert: '2026-12-16'
 ---
 ## Entstehung laut Quelle
 Hefepilze gehören bei fast allen Menschen zur normalen Flora von Haut, Schleimhaut und Darm. Bei Allgemeinerkrankungen

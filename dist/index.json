@@ -1731,6 +1731,7 @@
       "aktualisiert": "2026-11-02",
       "pfad": "data/behandlungen/kryolipolyse.md",
       "verweise_von": [
+        "haut:cellulite",
         "recht:nisv"
       ]
     },
@@ -3021,8 +3022,9 @@
           "fundstelle": "Stichwort „Shampoo“"
         }
       ],
-      "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "status": "geprueft",
+      "geprueft_am": "2026-12-16",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/formulierungen/shampoo.md",
       "verweise_von": [
         "begriff:konditionierungsmittel",
@@ -3077,8 +3079,9 @@
           "fundstelle": "Stichwort „Decksubstanzen“"
         }
       ],
-      "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "status": "geprueft",
+      "geprueft_am": "2026-12-16",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/formulierungen/sonnenschutz-mineralisch.md",
       "verweise_von": []
     },
@@ -3511,7 +3514,8 @@
         "haut:tinea-pedis",
         "haut:onychomykose",
         "haut:babyhaut",
-        "haut:pityriasis-versicolor"
+        "haut:pityriasis-versicolor",
+        "wirkstoff:ketoconazol"
       ],
       "quellen": [
         {
@@ -3523,8 +3527,9 @@
           "fundstelle": "Stichwort „Candidamykosen“"
         }
       ],
-      "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "status": "geprueft",
+      "geprueft_am": "2026-12-16",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/haut/candidose.md",
       "verweise_von": []
     },
@@ -3554,6 +3559,10 @@
         "koerper",
         "bindegewebe"
       ],
+      "verwandt": [
+        "wirkstoff:coffein",
+        "behandlung:kryolipolyse"
+      ],
       "quellen": [
         {
           "id": "quelle:ellsaesser-koerperpflegekunde",
@@ -3564,8 +3573,9 @@
           "fundstelle": "Stichwort „Orangenhaut“"
         }
       ],
-      "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "status": "geprueft",
+      "geprueft_am": "2026-12-16",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/haut/cellulite.md",
       "verweise_von": [
         "behandlung:kryolipolyse",
@@ -8719,7 +8729,7 @@
       "norm": "TätoV; VO (EU) 2020/2081",
       "geltung": "EU, DE",
       "fundstelle_amtlich": "BGBl I 2008, 2215; ABl. L 423 vom 15.12.2020",
-      "stand": "TätoV zuletzt geändert durch Art. 3 V v. 26.1.2016; REACH-Beschränkung gilt nach dem 4.1.2022, für Pigment Blue 15:3 und Green 7 nach dem 4.1.2023 (nicht am Text geprüft)",
+      "stand": "TätoV zuletzt geändert durch Art. 3 V v. 26.1.2016 (geprüft 2026-12-16); REACH Anhang XVII Eintrag 75 gilt nach dem 4.1.2022, für Pigment Blue 15:3 und Green 7 nach dem 4.1.2023 (am Text der VO (EU) 2020/2081 geprüft 2026-12-16; spätere Änderungen des Eintrags nicht geprüft)",
       "url": "https://www.gesetze-im-internet.de/t_tov/BJNR221500008.html",
       "kurz": "Farben für Tätowierung und Permanent Make-up sind keine Kosmetika; für sie gelten Stoffverbote und Kennzeichnungspflichten aus der deutschen TätoV und aus REACH Anhang XVII Eintrag 75.",
       "tags": [
@@ -8738,15 +8748,16 @@
       "quellen": [
         {
           "id": "quelle:gesetze-im-internet",
-          "fundstelle": "TätoV §§ 1–6, Anlagen 1–2 (Text gelesen 2026-11-02)"
+          "fundstelle": "TätoV §§ 1–6, Anlagen 1–2 (Text gelesen 2026-11-02, erneut 2026-12-16)"
         },
         {
           "id": "quelle:eur-lex",
-          "fundstelle": "VO (EU) 2020/2081, Anhang XVII Eintrag 75 REACH (Text noch nicht gelesen, siehe Offene Punkte)"
+          "fundstelle": "VO (EU) 2020/2081, Anhang I: Eintrag 75 Spalte 2 Abs. 1–10 und Anlage 13 (Text gelesen 2026-12-16)"
         }
       ],
-      "status": "entwurf",
-      "aktualisiert": "2026-11-02",
+      "status": "geprueft",
+      "geprueft_am": "2026-12-16",
+      "aktualisiert": "2026-12-16",
       "pruefen_bis": "2027-04-30",
       "pfad": "data/recht/taetowiermittel.md",
       "verweise_von": [
@@ -9942,6 +9953,7 @@
       "aktualisiert": "2026-10-28",
       "pfad": "data/wirkstoffe/coffein.md",
       "verweise_von": [
+        "haut:cellulite",
         "wirkstoff:gruentee"
       ]
     },
@@ -10751,6 +10763,7 @@
       "pfad": "data/wirkstoffe/ketoconazol.md",
       "verweise_von": [
         "formulierung:antischuppenshampoo",
+        "haut:candidose",
         "haut:kopfschuppen",
         "haut:pityriasis-versicolor",
         "haut:seborrhoisches-ekzem",
