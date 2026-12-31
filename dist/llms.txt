@@ -3,7 +3,7 @@
 > Wissensdatenbank zu Kosmetologie: Wirkstoffe, Haut, Behandlungen, Formulierungen, Recht, Begriffe, Quellen und Projektkontext.
 > Volltext eines Eintrags: Datei unter `pfad` lesen. Maschinenlesbar: dist/index.json.
 
-## wirkstoff (89)
+## wirkstoff (90)
 - `wirkstoff:3-benzyliden-campher` [3-Benzyliden-Campher (3-Benzylidene Camphor, 3-BC)](data/wirkstoffe/3-benzyliden-campher.md) – Früherer UV-B-Filter, heute in der EU verboten (Anhang II Nr. 1379); nur noch historisch relevant. [entwurf]
 - `wirkstoff:aha` [Alpha-Hydroxysäuren (AHA: Glykolsäure, Milchsäure u. a.)](data/wirkstoffe/aha.md) – Fruchtsäuren für Peelings und Hautglättung; erhöhen nachweislich die UV-Empfindlichkeit, Grenzwertangaben in Lehrbüchern widersprüchlich. [entwurf]
 - `wirkstoff:allantoin` [Allantoin](data/wirkstoffe/allantoin.md) – Ursprünglich aus Beinwell gewonnener, gut verträglicher Wirkstoff, der beruhigt, die Heilung fördert und die Haut glättet. [entwurf]
@@ -37,6 +37,7 @@
 - `wirkstoff:formaldehyd-abspalter` [Formaldehydabspalter (DMDM Hydantoin, Imidazolidinyl Urea, Diazolidinyl Urea)](data/wirkstoffe/formaldehyd-abspalter.md) – Konservierer, die Formaldehyd freisetzen; Kennzeichnungspflicht ab Schwellenwert, relevantes Kontaktallergen. [entwurf]
 - `wirkstoff:genistein-daidzein` [Genistein und Daidzein](data/wirkstoffe/genistein-daidzein.md) – Soja-Isoflavone; Höchstwerte 0,007 % (Genistein) bzw. 0,02 % (Daidzein) nach SCCS/1641/22. [entwurf]
 - `wirkstoff:glycerin` [Glycerin](data/wirkstoffe/glycerin.md) – Klassisches Feuchthaltemittel in fast allen wasserhaltigen Formulierungen; verbessert Hautfeuchte und Geschmeidigkeit. [entwurf]
+- `wirkstoff:glyoxylsaeure` [Glyoxylsäure](data/wirkstoffe/glyoxylsaeure.md) – Wirkstoff formaldehydfreier Haarglättungen; SCCS hält den Einsatz in Haarglättungsprodukten wegen Fällen akuter Nierenschädigung für nicht sicher (Vorabgutachten 12/2026). [entwurf]
 - `wirkstoff:gruentee` [Grüner Tee (Camellia sinensis)](data/wirkstoffe/gruentee.md) – Extrakt aus unfermentierten Teeblättern mit Catechinen wie EGCG; wird als Antioxidans gegen lichtbedingten oxidativen Stress eingesetzt. [entwurf]
 - `wirkstoff:hamamelis` [Hamamelis (Virginische Zaubernuss)](data/wirkstoffe/hamamelis.md) – Gerbstoffreicher Extrakt aus Blättern oder Rinde; zieht zusammen, wirkt entzündungshemmend und kommt bei unreiner Haut und nach der Sonne zum Einsatz. [entwurf]
 - `wirkstoff:homosalat` [Homosalate](data/wirkstoffe/homosalat.md) – UV-B-Filter, seit VO (EU) 2022/2195 nur noch in Gesichtsprodukten bis 7,34 % zulässig, nicht in Treibgassprays. [entwurf]

@@ -16,7 +16,7 @@ quellen:
 - {id: 'quelle:sccs'}
 - {id: quelle:springer-lexikon-kosmetik, fundstelle: "Stichwort „Methylparaben“, „Parabene“"}
 status: entwurf
-aktualisiert: '2026-12-16'
+aktualisiert: '2026-12-31'
 ---
 Stand: 2026-10-23. Impact: hoch (Dauerthema, Kennzeichnung "paraben-frei" als Marketing). Evidenzstufe: Konservierungswirkung etabliert; endokrine Bewertung durch SCCS, Verdacht nicht bestätigt, aber nicht ausgeräumt; für Butylparaben bei Kindern SCCS 2025: 0,14 % bei kombinierter Anwendung nicht sicher.
 
@@ -55,6 +55,7 @@ Welches Paraben und welche Menge in der INCI; Summe aller Konservierer; Kinderpr
 - SCCS/1651/23 Butylparaben (2023); SCCS/1652/23 Methylparaben (2023, Corrigendum 2024); SCCS/1674/25 Butylparaben, children exposure (2025), doi:10.2875/8367360 (Originaldokumente, Titel- und Schlussseiten gelesen).
 
 ## Änderungslog
+- 2026-12-31: Propylparaben: NHANES-Auswertung (5.848 Erwachsene) mit schwacher Assoziation zwischen Urinwert und Psoriasis, nach Korrektur für multiples Testen nicht signifikant; im Mausversuch lösten 2 % Propylparaben über 20 Tage psoriasisähnliche Veränderungen aus, auch die niedrigen Dosen (0,18 %, 1 %) veränderten einzelne Gene. 2 % liegt weit über der EU-Grenze von 0,14 % (als Säure, Summe mit Butylparaben). Tiermodell, Evidenz schwach; Bewertung unverändert. [Wahrscheinlich] Food Chem Toxicol 2026, PMID 43243861, doi:10.1016/j.fct.2026.116581. Dazu nur per Titel: chronische Propylparaben-Exposition und Uterus bei Mäusen (PMID 43242307).
 - 2026-12-16: Fall-Kontroll-Studie Spanien (303 Kinder, 3 bis 12 Jahre): Paraben-Aufnahme über die Nahrung (Fragebogen plus Lebensmittelgehalte) mit Übergewicht verknüpft, nach Korrektur für multiples Testen nicht mehr signifikant. Kosmetik-Exposition nicht erfasst; für die Kosmetikbewertung ohne Gewicht. [Wahrscheinlich] Nutrients 2026, PMID 43174964, doi:10.3390/nu18233998.
 - 2026-12-16: Spanisches Register REIDAC (21.397 Epikutantests, 2019 bis 2025): Männer reagierten häufiger auf den Paraben-Mix als Frauen, Frauen häufiger mit Kosmetik als Expositionsquelle. Querschnitt, Bewertung unverändert. [Wahrscheinlich] Contact Dermatitis 2026, PMID 43129983, doi:10.1111/cod.70291.
 - 2026-10-23: neu recherchiert.

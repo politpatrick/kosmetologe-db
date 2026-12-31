@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "anzahl": 260,
+  "anzahl": 261,
   "eintraege": [
     {
       "id": "begriff:antioxidans",
@@ -8001,6 +8001,7 @@
         "wirkstoff:ethylhexyl-salicylat",
         "wirkstoff:formaldehyd-abspalter",
         "wirkstoff:genistein-daidzein",
+        "wirkstoff:glyoxylsaeure",
         "wirkstoff:homosalat",
         "wirkstoff:ipbc",
         "wirkstoff:isothiazolinone",
@@ -8458,6 +8459,7 @@
         "kennzeichnung"
       ],
       "verwandt": [
+        "wirkstoff:glyoxylsaeure",
         "recht:kosmetikv-2014",
         "recht:vo-2024-996",
         "recht:anhang-ii-arzneistoffe",
@@ -8467,11 +8469,11 @@
       "quellen": [
         {
           "id": "quelle:eur-lex",
-          "fundstelle": "Konsolidierte Fassung 02009R1223-20260518, Art. 4, 5, 10, 11, 13, 19, 20"
+          "fundstelle": "Konsolidierte Fassung 02009R1223-20260518, Art. 4, 5, 10, 11, 13, 19, 20; VO (EU) 2026/2655 (ABl. L 2026/2655 vom 29.12.2026), Art. 2, Art. 6 und Anhang II"
         }
       ],
       "status": "geprueft",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-31",
       "geprueft_am": "2026-10-28",
       "pruefen_bis": "2027-01-31",
       "pfad": "data/recht/eu-kosmetikverordnung.md",
@@ -8503,6 +8505,7 @@
         "wirkstoff:fluorouracil",
         "wirkstoff:formaldehyd-abspalter",
         "wirkstoff:genistein-daidzein",
+        "wirkstoff:glyoxylsaeure",
         "wirkstoff:hydrochinon",
         "wirkstoff:ipbc",
         "wirkstoff:isothiazolinone",
@@ -8913,7 +8916,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-02",
+      "aktualisiert": "2026-12-31",
       "regulierung": [
         "recht:eu-kosmetikverordnung"
       ],
@@ -9147,7 +9150,8 @@
       "pfad": "data/wirkstoffe/ammoniumthioglykolat.md",
       "verweise_von": [
         "behandlung:haarentfernung",
-        "haut:strapaziertes-haar"
+        "haut:strapaziertes-haar",
+        "wirkstoff:glyoxylsaeure"
       ]
     },
     {
@@ -9780,7 +9784,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-04",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/centella-asiatica.md",
       "verweise_von": [
         "wirkstoff:madecassosid"
@@ -10151,7 +10155,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-16",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/exosomen.md",
       "verweise_von": []
     },
@@ -10240,7 +10244,8 @@
       "pfad": "data/wirkstoffe/formaldehyd-abspalter.md",
       "verweise_von": [
         "begriff:konservierungsmittel",
-        "haut:kontaktekzem"
+        "haut:kontaktekzem",
+        "wirkstoff:glyoxylsaeure"
       ]
     },
     {
@@ -10336,6 +10341,54 @@
         "wirkstoff:hyaluronsaeure",
         "wirkstoff:kristall-mittagsblume",
         "wirkstoff:urea"
+      ]
+    },
+    {
+      "id": "wirkstoff:glyoxylsaeure",
+      "typ": "wirkstoff",
+      "titel": "Glyoxylsäure",
+      "aliase": [
+        "Glyoxylic Acid",
+        "Oxoessigsäure"
+      ],
+      "inci": "GLYOXYLIC ACID",
+      "cas": "298-12-4",
+      "stoffgruppe": "Säure (Aldehydcarbonsäure)",
+      "funktionen": [
+        "haarglaettend"
+      ],
+      "evidenz": "nicht-bewertet",
+      "impact": "hoch",
+      "vorsicht_bei": [
+        "Haarglättung im Salon",
+        "Nierenerkrankung"
+      ],
+      "regulierung": [
+        "recht:eu-kosmetikverordnung"
+      ],
+      "kurz": "Wirkstoff formaldehydfreier Haarglättungen; SCCS hält den Einsatz in Haarglättungsprodukten wegen Fällen akuter Nierenschädigung für nicht sicher (Vorabgutachten 12/2026).",
+      "tags": [
+        "haar",
+        "haarglaettung",
+        "sicherheit",
+        "sccs"
+      ],
+      "verwandt": [
+        "wirkstoff:formaldehyd-abspalter",
+        "wirkstoff:ammoniumthioglykolat",
+        "recht:eu-kosmetikverordnung"
+      ],
+      "quellen": [
+        {
+          "id": "quelle:sccs",
+          "fundstelle": "SCCS/1691/26, vorläufige Fassung vom 16.12.2026, Schlussfolgerungen (Webseite der Kommission)"
+        }
+      ],
+      "status": "entwurf",
+      "aktualisiert": "2026-12-31",
+      "pfad": "data/wirkstoffe/glyoxylsaeure.md",
+      "verweise_von": [
+        "recht:eu-kosmetikverordnung"
       ]
     },
     {
@@ -10522,7 +10575,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-02",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/hyaluronsaeure.md",
       "verweise_von": [
         "begriff:humectant",
@@ -11189,7 +11242,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-16",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/niacinamid.md",
       "verweise_von": [
         "haut:fettige-haut",
@@ -11415,7 +11468,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-16",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/parabene.md",
       "verweise_von": [
         "begriff:konservierungsmittel"
@@ -11867,7 +11920,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-02",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/retinal.md",
       "verweise_von": [
         "haut:reife-haut",
@@ -11936,7 +11989,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-02",
+      "aktualisiert": "2026-12-31",
       "pruefen_bis": "2027-05-01",
       "verwandt": [
         "wirkstoff:retinyl-acetat",
@@ -12123,7 +12176,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-31",
       "evidenz": "nicht-bewertet",
       "impact": "offen",
       "pfad": "data/wirkstoffe/salicylsaeure.md",
@@ -12607,7 +12660,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-02",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/tranexamsaeure.md",
       "verweise_von": [
         "haut:melasma"
@@ -12904,7 +12957,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-12-16",
+      "aktualisiert": "2026-12-31",
       "pfad": "data/wirkstoffe/urea.md",
       "verweise_von": [
         "begriff:nmf",

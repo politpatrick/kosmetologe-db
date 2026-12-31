@@ -17,7 +17,7 @@ verwandt: [wirkstoff:retinol, wirkstoff:retinyl-palmitat, wirkstoff:retinyl-acet
 quellen:
 - {id: 'quelle:ellsaesser-koerperpflegekunde', fundstelle: 'Kap. 4.1.5, S. 76; Kap. 14 (INCI-Liste)'}
 status: entwurf
-aktualisiert: '2026-11-02'
+aktualisiert: '2026-12-31'
 ---
 Stand: 2026-11-02. Impact: offen. Bisher nur Lehrbuchangabe, keine eigene Studienrecherche.
 
@@ -39,3 +39,6 @@ insgesamt: trockene, schuppige oder zu Unreinheiten neigende Haut, Hautalterung,
 
 ## Offen
 PubMed-Recherche (Wirksamkeit, Verträglichkeit), CosIng, Rechtsstand.
+
+## Änderungslog (neueste oben)
+- 2026-12-31: Erste Studienangabe in dieser Datei. Retinaldehyd-Creme (Avène), einmal täglich über zwei Monate: offene Vorher-nachher-Studie mit weniger Rauheit und Krähenfüßen sowie eine randomisierte Split-Body-Studie, die per Proteomik mehr epidermale Retinoid-Effektorproteine fand. Ohne Vehikelkontrolle für den klinischen Teil, Teilnehmerzahl im gelesenen Abstractteil nicht genannt. **Herstellernah** (Pierre Fabre). Evidenz schwach; Feld `evidenz` bleibt nicht-bewertet, bis mehr als eine Herstellerstudie vorliegt. [Wahrscheinlich] Dermatol Ther (Heidelb) 2026, PMID 43226900, doi:10.1007/s13555-026-02022-3.

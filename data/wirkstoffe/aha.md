@@ -17,7 +17,7 @@ quellen:
 - {id: 'quelle:herrmann-trinkkeller-dermatologie'}
 - {id: quelle:springer-lexikon-kosmetik, fundstelle: "Stichwort „Glycolic Acid“, „Alpha-Hydroxysäuren“"}
 status: entwurf
-aktualisiert: '2026-11-02'
+aktualisiert: '2026-12-31'
 regulierung: ['recht:eu-kosmetikverordnung']
 ---
 Stand: 2026-10-23. Impact: mittel. Erstellt aus der Literaturliste (Konfliktfall: widersprüchliche Grenzwerte in Herrmann/Trinkkeller 2020 und Ellsässer 2020).
@@ -53,4 +53,5 @@ Welcher Wert (4 %, 5 %, 7 % oder 10 %) für ein konkretes Produkt „korrekt“ 
 - Sun et al. (2026), doi:10.1002/lsm.70174; Hamza Dorgham et al. (2026), doi:10.1016/j.jaad.2026.05.123
 
 ## Änderungslog (neueste oben)
+- 2026-12-31: Erste Studienangabe zu Glykolsäure in dieser Datei: 35-%-Glykolsäure-Peeling im Abstand von vier Wochen gegen intradermale Tranexamsäure bei Melasma, 34 Personen, nicht randomisiert; mMASI in beiden Gruppen gesenkt, nach Ausgangswert-Korrektur kein Gruppenunterschied. Evidenz schwach. [Wahrscheinlich] Cureus 2026, PMID 43249462, doi:10.7759/cureus.120360.
 - 2026-10-23: Datei neu angelegt, Grenzwertkonflikt gegen SCCNFP und CIR geprüft.

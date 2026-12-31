@@ -12,7 +12,7 @@ quellen:
 - {id: 'quelle:kosmetologe-projekt', fundstelle: Wirkstoffdatei tranexamsaeure.md}
 - {id: 'quelle:pubmed'}
 status: entwurf
-aktualisiert: '2026-12-02'
+aktualisiert: '2026-12-31'
 ---
 Stand: 2026-10-20. Impact: mittel. Hinweis: Die meisten neuen Treffer betreffen perioperative Anwendung in der ästhetischen Chirurgie und systemische Gabe, nicht die topische Kosmetik.
 
@@ -36,6 +36,7 @@ Die Frage, ob topische TXA-Produkte (Serum) ohne orale Gabe wirksam sind, ist mi
 Siehe oben, jeweils PubMed-Abfrage 2026-10-20.
 
 ## Änderungslog (neueste oben)
+- 2026-12-31: Intradermale TXA gegen 35-%-Glykolsäure-Peeling bei Melasma: 34 Personen in Pakistan, abwechselnd zugeteilt (nicht randomisiert), Auswertung nach 8 statt geplant 12 Wochen. Beide Gruppen besser; nach Korrektur für den ungleichen Ausgangs-mMASI kein Unterschied. Nicht topisch. Evidenz schwach, Bewertung unverändert. [Wahrscheinlich] Cureus 2026, PMID 43249462, doi:10.7759/cureus.120360.
 - 2026-12-02: Retrospektive Praxisdatenauswertung (3090 Personen mit Melasma, Indien) zu einer Fünffach-Kombinationscreme mit 1 % topischer Tranexamsäure; ohne Kontrolle, herstellernah, Beitrag der TXA nicht isolierbar, Details unter `kojisaeure.md`. Evidenz für topische TXA unverändert schwach. [Wahrscheinlich] PMID 43105687, doi:10.7759/cureus.118717.
 - 2026-12-02: Systematischer Review zu aknebedingter Pigmentierung (51 Studien): Tranexamsäure-haltige Zubereitungen mit teilweisem Ansprechen in einzelnen Studien; Details unter `azelainsaeure.md`. Bewertung unverändert. [Wahrscheinlich] PMID 43094815, doi:10.1093/skinhd/vzag112.
 - 2026-11-25: RCT, 45 Personen mit therapieresistentem Melasma: orale TXA, intradermale TXA oder Er:YAG-Laser, jeweils zusätzlich zu 4 % Hydrochinon. Größte MASI-Abnahme mit oraler TXA, dann Laser, dann intradermale TXA; Nebenwirkungen mild, keine Thromboembolien. Kleine Gruppen (je 15), Verblindung im Abstract nicht beschrieben, Ausgangs-MASI zwischen den Armen unterschiedlich. Orale und injizierte Anwendung, nicht auf topische Kosmetik übertragbar. Evidenz moderat für orale TXA als Zusatz, für topische TXA unverändert schwach. [Wahrscheinlich] J Cosmet Dermatol 2026;25(7):e71063, PMID 43047044, doi:10.1111/jocd.71063.

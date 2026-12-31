@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31 – Wochenrecherche
+- `recht:eu-kosmetikverordnung`: Änderungen durch VO (EU) 2026/2655 (CMR-Ausnahmen, Art. 14a, Nanomaterial-Meldung, INCI-Nomenklatur, Fernabsatz-Kennzeichnung) am Originaltext ergänzt
+- Neu: `wirkstoff:glyoxylsaeure` (Impact hoch) nach SCCS-Vorabgutachten SCCS/1691/26
+- Änderungslog in elf Wirkstoffdateien (u. a. Retinal, Niacinamid, Urea, Exosomen, Parabene); Bericht `berichte/recherche/2026-12-31.md`
+
 ## 2026-12-31 – Wöchentliche Prüfung (5 Einträge, Nachholung)
 - Die Prüfung vom 2026-12-16 war nur lokal committet und nie als Pull Request veröffentlicht. Sie wird hier übernommen.
 - Alle fünf Einträge am 2026-12-31 erneut gegen die Originale und die amtlichen Texte (gesetze-im-internet.de, EUR-Lex)
