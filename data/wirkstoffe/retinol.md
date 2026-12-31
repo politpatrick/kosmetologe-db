@@ -22,7 +22,7 @@ quellen:
 - {id: 'quelle:sccs'}
 - {id: 'quelle:ellsaesser-koerperpflegekunde'}
 status: entwurf
-aktualisiert: '2026-12-02'
+aktualisiert: '2026-12-31'
 pruefen_bis: 2027-05-01
 verwandt: ['wirkstoff:retinyl-acetat', 'wirkstoff:retinyl-palmitat', 'wirkstoff:retinal']
 ---
@@ -55,6 +55,7 @@ Die Frage, ob eine Nanoträger-Formulierung klinisch relevant besser wirkt, ist 
 Verordnung (EU) 2024/996 (EUR-Lex), Anhang III Eintrag 376; Ellsässer (2020) Kap. 12; Int J Pharm X (2026), doi:10.1016/j.ijpx.2026.100668; Food Chem (2026), doi:10.1016/j.foodchem.2026.150783 (PubMed-Abfrage 2026-10-20).
 
 ## Änderungslog (neueste oben)
+- 2026-12-31: Zur zitierten Arbeit über Lipidnanopartikel (Int J Pharm X 2026, doi:10.1016/j.ijpx.2026.100668) ist ein Corrigendum erschienen; Inhalt der Korrektur nicht gelesen, Bewertung unverändert. PMID 43252139, doi:10.1016/j.ijpx.2026.100686.
 - 2026-12-02: Einarmige prospektive Studie aus Thailand mit 30 Personen mit Melasma (Fitzpatrick III–IV): Serum mit Hydroxypinakolon-Retinoat (HPR) und Retinol nachts über acht Wochen plus getönter Sonnenschutz mit Polypodium-leucotomos-Extrakt über zwölf Wochen; Pigment- und Schweregradmaße nahmen leicht ab, zehn Personen hatten lokale Reizungen. Die Autorinnen und Autoren schreiben selbst, dass das unkontrollierte Design keinen Wirksamkeitsnachweis und keine Zuordnung zu einzelnen Produkten oder Stoffen erlaubt; Registrierung erst nach Studienende. Evidenz schwach für Melasma, Gesamtbewertung unverändert. [Wahrscheinlich] Life (Basel) 2026;16(11):1947, PMID 43090767, doi:10.3390/life16111947.
 - 2026-10-23: Rechtsstand VO (EU) 2024/996 ergänzt.
 - 2026-10-20: Datei angelegt.

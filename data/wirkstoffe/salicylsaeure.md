@@ -23,7 +23,7 @@ quellen:
 - {id: 'quelle:herrmann-trinkkeller-dermatologie'}
 - {id: 'quelle:tadros-formulierungen'}
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-31'
 evidenz: nicht-bewertet
 impact: offen
 ---
@@ -53,6 +53,7 @@ Wirkmechanismus, Studienlage (PubMed/SCCS-Gutachten) und wirksame Konzentrations
 Projektliteratur, Kürzel: E 4.3.1, D 29.1, 31.2.3 (E = Ellsässer 2020, D = Herrmann/Trinkkeller 2020, T = Tadros 2023, L = Springer Lexikon 2020). VO (EG) Nr. 1223/2009, konsolidierte Fassung 18.05.2026 (CELEX 02009R1223-20260518), Anhang III Nr. 98, Anhang V Nr. 3.
 
 ## Änderungslog (neueste oben)
+- 2026-12-31: Erste Studienangabe in dieser Datei: Kombination von „supramolekularer“ Salicylsäure mit Niacinamid bei Akne, 45 Personen, einarmig, 4 Wochen; Läsionen, Mikrokomedonen und Talg verringert. **Herstellernah** (La Roche-Posay/L'Oréal China). Evidenz schwach. [Wahrscheinlich] Skin Res Technol 2026, PMID 43231083, doi:10.1111/srt.70414. Details siehe `wirkstoff:niacinamid`.
 - 2026-10-26: Rechtsstand-Abschnitt aus der konsolidierten Fassung 18.05.2026 ergänzt.
 - 2026-10-23: Datei aus der Literatur-Wirkstoffliste angelegt (Literaturstand, keine Recherche).
 

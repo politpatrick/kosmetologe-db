@@ -28,6 +28,7 @@ Bewertungskriterien: Evidenzstufe (stark / moderat / schwach / keine, gemäß Pr
 | Genistein / Daidzein | genistein-daidzein.md | Rechtsstand: max. 0,007 % / 0,02 % (SCCS/1641/22); Wirksamkeit nicht geprüft | VO 2024/996 | mittel |
 | Retinyl Acetate | retinyl-acetat.md | Rechtsstand wie Retinol (Anh. III 376); Wirksamkeit nicht geprüft | VO 2024/996 | hoch |
 | Triclocarban | triclocarban.md | Rechtsstand: Anh. V 23 max. 0,2 % (SCCS/1643/22); Angaben aus Kurzfassung des Verordnungstexts | VO 2024/996 | mittel |
+| Glyoxylsäure | glyoxylsaeure.md | nicht bewertet (Wirksamkeit nicht recherchiert); SCCS/1691/26 (vorläufig, 16.12.2026): in Haarglättungsprodukten nicht sicher wegen Fällen akuter Nierenschädigung | SCCS 2026 | hoch (Sicherheit, Regulierung absehbar) |
 | Bakuchiol | – (noch keine Datei) | moderat bis schwach: vehikelkontrollierter RCT (73 Personen, 84 Tage, China), herstellernah (Sytheon/Hallstar); PubMed-Abstract, 2026-11-25 | J Cosmet Dermatol 2026 | offen (Kandidat für eigene Datei) |
 
 ## B. Wirkstoffe aus der Literatur-Wirkstoffliste (nicht recherchiert)
