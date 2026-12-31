@@ -6,19 +6,19 @@ aliase: [TätoV, Tätowiermittel-Verordnung, REACH Anhang XVII Eintrag 75, Veror
 norm: TätoV; VO (EU) 2020/2081
 geltung: EU, DE
 fundstelle_amtlich: BGBl I 2008, 2215; ABl. L 423 vom 15.12.2020
-stand: "TätoV zuletzt geändert durch Art. 3 V v. 26.1.2016 (geprüft 2026-12-16); REACH Anhang XVII Eintrag 75 gilt nach dem 4.1.2022, für Pigment Blue 15:3 und Green 7 nach dem 4.1.2023 (am Text der VO (EU) 2020/2081 geprüft 2026-12-16; spätere Änderungen des Eintrags nicht geprüft)"
+stand: "TätoV zuletzt geändert durch Art. 3 V v. 26.1.2016 (geprüft 2026-12-31); REACH Anhang XVII Eintrag 75 gilt nach dem 4.1.2022, für Pigment Blue 15:3 und Green 7 nach dem 4.1.2023 (am Text der VO (EU) 2020/2081 geprüft 2026-12-31; spätere Änderungen des Eintrags nicht geprüft)"
 url: https://www.gesetze-im-internet.de/t_tov/BJNR221500008.html
 kurz: Farben für Tätowierung und Permanent Make-up sind keine Kosmetika; für sie gelten Stoffverbote und Kennzeichnungspflichten aus der deutschen TätoV und aus REACH Anhang XVII Eintrag 75.
 tags: [recht, eu, de, pigmentierung, taetowierung]
 verwandt: [behandlung:permanent-make-up, recht:eu-kosmetikverordnung, recht:anhang-ii-arzneistoffe, recht:nisv]
 quellen:
   - id: quelle:gesetze-im-internet
-    fundstelle: "TätoV §§ 1–6, Anlagen 1–2 (Text gelesen 2026-11-02, erneut 2026-12-16)"
+    fundstelle: "TätoV §§ 1–6, Anlagen 1–2 (Text gelesen 2026-11-02, erneut 2026-12-16 und 2026-12-31)"
   - id: quelle:eur-lex
-    fundstelle: "VO (EU) 2020/2081, Anhang I: Eintrag 75 Spalte 2 Abs. 1–10 und Anlage 13 (Text gelesen 2026-12-16)"
+    fundstelle: "VO (EU) 2020/2081, Anhang I: Eintrag 75 Spalte 2 Abs. 1–10 und Anlage 13 (Text gelesen 2026-12-16, erneut 2026-12-31)"
 status: geprueft
-geprueft_am: 2026-12-16
-aktualisiert: 2026-12-16
+geprueft_am: 2026-12-31
+aktualisiert: 2026-12-31
 pruefen_bis: 2027-04-30
 ---
 ## Deutsche Tätowiermittel-Verordnung (TätoV, seit 1.5.2009)

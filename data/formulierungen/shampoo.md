@@ -34,8 +34,8 @@ quellen:
 - id: quelle:springer-lexikon-kosmetik
   fundstelle: "Stichwort „Shampoo“"
 status: geprueft
-geprueft_am: '2026-12-16'
-aktualisiert: '2026-12-16'
+geprueft_am: '2026-12-31'
+aktualisiert: '2026-12-31'
 ---
 ## Anforderungen
 Gute Reinigung, stabiler Schaum, leichtes Ausspülen auch in hartem Wasser, gute Nass- und Trockenkämmbarkeit, Glanz,

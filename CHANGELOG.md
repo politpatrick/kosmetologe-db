@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31 – Wöchentliche Prüfung (5 Einträge, Nachholung)
+- Die Prüfung vom 2026-12-16 war nur lokal committet und nie als Pull Request veröffentlicht. Sie wird hier übernommen.
+- Alle fünf Einträge am 2026-12-31 erneut gegen die Originale und die amtlichen Texte (gesetze-im-internet.de, EUR-Lex)
+  geprüft, mit demselben Ergebnis; `geprueft_am` und `aktualisiert` auf 2026-12-31 gesetzt
+
 ## 2026-12-16 – Wöchentliche Prüfung (5 Einträge)
 - `recht:taetowiermittel` am Text der TätoV und der VO (EU) 2020/2081 geprüft und auf `geprueft` gesetzt: REACH-Abschnitt
   neu gefasst (Geltungsbereich inkl. Microblading, Grenzwerte, Übergang für Pigment Blue 15:3/Green 7, Kennzeichnung,

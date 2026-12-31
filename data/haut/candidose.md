@@ -38,8 +38,8 @@ quellen:
 - id: quelle:springer-lexikon-kosmetik
   fundstelle: Stichwort „Candidamykosen“
 status: geprueft
-geprueft_am: '2026-12-16'
-aktualisiert: '2026-12-16'
+geprueft_am: '2026-12-31'
+aktualisiert: '2026-12-31'
 ---
 ## Entstehung laut Quelle
 Hefepilze gehören bei fast allen Menschen zur normalen Flora von Haut, Schleimhaut und Darm. Bei Allgemeinerkrankungen

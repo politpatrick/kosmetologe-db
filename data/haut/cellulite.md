@@ -29,8 +29,8 @@ quellen:
 - id: quelle:springer-lexikon-kosmetik
   fundstelle: "Stichwort „Orangenhaut“"
 status: geprueft
-geprueft_am: '2026-12-16'
-aktualisiert: '2026-12-16'
+geprueft_am: '2026-12-31'
+aktualisiert: '2026-12-31'
 ---
 ## Einordnung
 Laut Quelle sind beide Erscheinungen keine reinen Schönheitsfehler, sondern Veränderungen von Binde- und Fettgewebe.
