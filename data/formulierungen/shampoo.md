@@ -33,8 +33,9 @@ quellen:
   fundstelle: Kap. 10.1–10.4, S. 219–222
 - id: quelle:springer-lexikon-kosmetik
   fundstelle: "Stichwort „Shampoo“"
-status: entwurf
-aktualisiert: '2026-10-28'
+status: geprueft
+geprueft_am: '2026-12-31'
+aktualisiert: '2026-12-31'
 ---
 ## Anforderungen
 Gute Reinigung, stabiler Schaum, leichtes Ausspülen auch in hartem Wasser, gute Nass- und Trockenkämmbarkeit, Glanz,
@@ -45,16 +46,17 @@ Fülle und vor allem geringe Reizung von Haut und Augen.
 - Amphotere Tenside wie Betaine senken die Reizung, verstärken den Schaum und verdicken.
 - Nichtionische Tenside (Alkanolamide, Aminoxide) stabilisieren Schaum und Viskosität.
 - Kationische Polymere neutralisieren die negativ geladene Haaroberfläche und verbessern die Kämmbarkeit.
-- Babyshampoos setzen auf besonders milde amphotere Tenside.
+- Babyshampoos setzen auf besonders milde amphotere Tenside (Tadros nennt Imidazolin-Derivate).
 
 ## Ergänzungen aus Ellsässer (Kap. 9)
-- Shampoos dürfen nicht alkalisch sein, sonst quillt das Haar und die Schuppenschicht stellt sich auf; leicht saure
-  Shampoos sind günstig.
+- Shampoos dürfen nicht alkalisch sein, sonst quillt das Haar und die Schuppenschicht stellt sich auf; das Haar wird stumpf.
+  Ein leicht saurer pH-Wert ist daher günstig (eigene Folgerung).
 - Tenside sollen schleimhautverträglich sein, weil sie ins Auge gelangen können. Amphotere und nichtionische Tenside
   gelten als die mildesten; Eiweißkondensate ziehen auf geschädigtes Haar auf und machen es kämmbarer.
 - Schaum ist für die Reinigungswirkung nicht nötig; gerade milde Tenside schäumen wenig.
 - 2-in-1-Produkte enthalten Konditionierungsmittel und ersetzen eine Spülung.
-- Trockenshampoos sind Puder (Stärke, Kaolin, Bentonit, Kieselsäure, Talkum, Magnesiumcarbonat), die Fett aufsaugen.
+- Trockenshampoos sind Puder oder Pudersprays (Stärke, Kaolin, Bentonit, Kieselsäure, Talkum, Magnesiumcarbonat), die Fett
+  aufsaugen und ausgebürstet werden; geeignet für schnell fettende Ansätze.
 - Varianten gibt es u. a. für feines, trockenes, strapaziertes, coloriertes und graues Haar, gegen Schuppen und als Babyshampoo.
 
 ## Hinweis zur Quelle
