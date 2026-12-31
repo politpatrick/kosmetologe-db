@@ -16,7 +16,7 @@ quellen:
 - {id: 'quelle:sccs'}
 - {id: 'quelle:springer-lexikon-kosmetik', fundstelle: 'Stichwort „Arbutin“'}
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-16'
 ---
 Stand: 2026-10-26. Impact: hoch (EU-Grenzwerte seit 2024; häufig in Aufhellprodukten; Hydrochinon-Freisetzung ist der Sicherheitskern). Evidenzstufe: Sicherheitsbewertung durch SCCS (über Verordnungstext zitiert); Wirksamkeit hier nicht geprüft.
 
@@ -42,5 +42,6 @@ Wirksamkeit am Menschen, Stabilität in Formulierungen, tatsächlicher Hydrochin
 Verordnung (EU) 2024/996 (EUR-Lex), Anhang III Einträge 377/378, Erwägungsgründe 5/6; Springer Lexikon Kosmetik (2020).
 
 ## Änderungslog (neueste oben)
+- 2026-12-16: Narrativer Review zu klinischer Wirksamkeit und Sicherheit von Tyrosinasehemmern (Hydrochinon, Arbutin, Deoxyarbutin, Kojisäure, Resveratrol, 4-Butylresorcin, Thiamidol): meist günstige Ergebnisse bei kurzfristig guter Verträglichkeit, aber kleine, kurze Studien mit Mehrstoffprodukten, sodass die Wirkung selten einem Stoff zuzuordnen ist. Keine systematische Methodik erkennbar; Bewertung unverändert. [Wahrscheinlich] Clin Drug Investig 2026, PMID 43147519, doi:10.1007/s40261-026-01616-1.
 - 2026-10-28: Neuer Fund, Bewertung unverändert. Mausmodell (haarlose Mäuse, einmalige UVB-Dosis, Auswertung Tag 4): mit Arbutin bzw. Kojisäure beladene Hydrogel-Patches (methacrylierte Hyaluronsäure auf Nanofasermembran) verringerten die UVB-bedingte Epidermisverdickung; gegenüber frei aufgetragenem Wirkstoff uneinheitlich. Autoren nennen selbst fehlende Kontrollen (Patch ohne Wirkstoff, Okklusion), daher Wirkstoff- und Trägereffekt nicht trennbar; Pigmentierung nur histologisch, keine Humandaten. Evidenz schwach. [Wahrscheinlich] J Appl Biomater Funct Mater 2026, PMID 42929246, doi:10.1177/22808000261502102.
 - 2026-10-23: Datei neu angelegt.

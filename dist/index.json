@@ -9187,7 +9187,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/arbutin.md",
       "verweise_von": [
         "recht:vo-2024-996",
@@ -9226,7 +9226,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/ascorbinsaeure.md",
       "verweise_von": [
         "begriff:antioxidans",
@@ -9305,7 +9305,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/azelainsaeure.md",
       "verweise_von": [
         "haut:melasma",
@@ -9473,7 +9473,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-16",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/benzophenon-3.md",
       "verweise_von": []
     },
@@ -10011,8 +10011,8 @@
         "aufhellend"
       ],
       "evidenz": "schwach",
-      "impact": "mittel",
-      "kurz": "Stabiles Vitamin-C-Derivat; bisher nur In-vitro-Daten, keine Humanstudien.",
+      "impact": "hoch",
+      "kurz": "Stabiles Vitamin-C-Derivat; Wirksamkeit nur In-vitro belegt, gehäufte Fälle allergischer Kontaktdermatitis (Fallserie 2026).",
       "quellen": [
         {
           "id": "quelle:kosmetologe-projekt",
@@ -10023,7 +10023,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/ethyl-ascorbinsaeure.md",
       "verweise_von": [
         "wirkstoff:ascorbinsaeure"
@@ -10151,7 +10151,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-18",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/exosomen.md",
       "verweise_von": []
     },
@@ -10522,7 +10522,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-25",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/hyaluronsaeure.md",
       "verweise_von": [
         "begriff:humectant",
@@ -10660,7 +10660,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/isothiazolinone.md",
       "verweise_von": [
         "begriff:konservierungsmittel",
@@ -10807,7 +10807,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/kojisaeure.md",
       "verweise_von": [
         "haut:melasma",
@@ -11189,7 +11189,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-25",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/niacinamid.md",
       "verweise_von": [
         "haut:fettige-haut",
@@ -11415,7 +11415,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-04",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/parabene.md",
       "verweise_von": [
         "begriff:konservierungsmittel"
@@ -11936,7 +11936,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-02",
+      "aktualisiert": "2026-12-02",
       "pruefen_bis": "2027-05-01",
       "verwandt": [
         "wirkstoff:retinyl-acetat",
@@ -12574,7 +12574,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-10-28",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/tocopherol.md",
       "verweise_von": [
         "begriff:antioxidans",
@@ -12607,7 +12607,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-25",
+      "aktualisiert": "2026-12-02",
       "pfad": "data/wirkstoffe/tranexamsaeure.md",
       "verweise_von": [
         "haut:melasma"
@@ -12904,7 +12904,7 @@
         }
       ],
       "status": "entwurf",
-      "aktualisiert": "2026-11-16",
+      "aktualisiert": "2026-12-16",
       "pfad": "data/wirkstoffe/urea.md",
       "verweise_von": [
         "begriff:nmf",

@@ -15,7 +15,7 @@ quellen:
 - {id: 'quelle:springer-lexikon-kosmetik', fundstelle: 'Stichwort „Azelaic Acid“'}
 - {id: 'quelle:herrmann-trinkkeller-dermatologie'}
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-02'
 ---
 Stand: 2026-10-23. Impact: hoch (stärkste Evidenz der vier geprüften Konfliktfälle). Erstellt aus der Literaturliste (Lexikon: nur „Puffersubstanz“; Herrmann/Trinkkeller: Arzneimittel bei Rosacea/Akne).
 
@@ -44,4 +44,6 @@ Als Wirkstoff in Rezeptur und zugelassenen Arzneimitteln etabliert; im Springer 
 - Herrmann/Trinkkeller (2020); Springer Lexikon (2020)
 
 ## Änderungslog (neueste oben)
+- 2026-12-02: Systematischer Review (PROSPERO-registriert) zu aknebedingter Pigmentierung, 51 Studien mit 1868 Personen, wegen Heterogenität ohne Metaanalyse: topische Retinoide und Azelainsäure führten in den meisten eingeschlossenen Studien zu einer teilweisen Besserung; auch 2-MNG, Thiamidol, Cysteamin, Tranexamsäure und Hydrochinon zeigten teilweises Ansprechen. Kleine Stichproben, uneinheitliche Endpunkte. Stützt den Einsatz bei postinflammatorischer Hyperpigmentierung nach Akne; Gesamtbewertung stark unverändert. [Wahrscheinlich] Skin Health Dis 2026, PMID 43094815, doi:10.1093/skinhd/vzag112.
+- 2026-12-02: Retrospektive Praxisdatenauswertung (3090 Personen mit Melasma, Indien) zu einer Fünffach-Kombinationscreme mit 10 % liposomaler Azelainsäure; ohne Kontrolle, herstellernah, Details unter `kojisaeure.md`. Evidenz schwach für die Kombination. [Wahrscheinlich] PMID 43105687, doi:10.7759/cureus.118717.
 - 2026-10-23: Datei neu angelegt aus Literaturliste und PubMed-Suche.

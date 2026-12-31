@@ -16,7 +16,7 @@ quellen:
 - {id: 'quelle:sccs'}
 - {id: 'quelle:springer-lexikon-kosmetik', fundstelle: 'Stichwort „Kojic Acid“'}
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-16'
 ---
 Stand: 2026-10-26. Impact: mittel (EU-Grenzwert seit 2024; Aufhellprodukte stark vermarktet). Evidenzstufe: Sicherheitsbewertung durch SCCS (Primärquelle, über Verordnungstext zitiert); Wirksamkeit am Menschen hier nicht geprüft.
 
@@ -39,5 +39,7 @@ Andere Aufheller sind teils eigens begrenzt (Arbutin, Alpha-Arbutin) oder Arznei
 Verordnung (EU) 2024/996 (EUR-Lex), Anhang III Eintrag 375, Erwägungsgrund 14; Springer Lexikon Kosmetik (2020).
 
 ## Änderungslog (neueste oben)
+- 2026-12-16: Narrativer Review zu Tyrosinasehemmern (u. a. Kojisäure, Arbutin, Hydrochinon, Thiamidol): Studienlage klein, kurz und von Mehrstoffprodukten geprägt; Langzeitsicherheit offen. Bewertung unverändert. [Wahrscheinlich] Clin Drug Investig 2026, PMID 43147519, doi:10.1007/s40261-026-01616-1.
+- 2026-12-02: Retrospektive Praxisdatenauswertung aus Indien (3090 Personen mit Melasma, 383 Zentren, zwei Monate): Kombinationscreme mit 3 % Kojisäure, 10 % liposomaler Azelainsäure, 1 % Tranexamsäure, 3 % Glykolsäure und 1,5 % 4-n-Butylresorcin; Schweregrad nahm über die Zeit ab, überwiegend leichte lokale Reizungen. Keine Kontrollgruppe, Beitrag einzelner Stoffe nicht trennbar. **Herstellernah** (Mitautorenschaft aus Medical Affairs von Indchemie Health Specialities). Die Kojisäure-Konzentration liegt über dem EU-Höchstwert von 1 % für Gesichts- und Handprodukte (siehe Rechtsstand), die Rezeptur wäre so in der EU als Kosmetik nicht verkehrsfähig. Evidenz schwach, Bewertung unverändert. [Wahrscheinlich] Cureus 2026;18(10):e118717, PMID 43105687, doi:10.7759/cureus.118717.
 - 2026-10-28: Neuer Fund, Bewertung unverändert. Mausmodell (haarlose Mäuse, einmalige UVB-Dosis, Auswertung Tag 4): mit Arbutin bzw. Kojisäure beladene Hydrogel-Patches (methacrylierte Hyaluronsäure auf Nanofasermembran) verringerten die UVB-bedingte Epidermisverdickung; gegenüber frei aufgetragenem Wirkstoff uneinheitlich. Autoren nennen selbst fehlende Kontrollen (Patch ohne Wirkstoff, Okklusion), daher Wirkstoff- und Trägereffekt nicht trennbar; Pigmentierung nur histologisch, keine Humandaten. Evidenz schwach. [Wahrscheinlich] J Appl Biomater Funct Mater 2026, PMID 42929246, doi:10.1177/22808000261502102.
 - 2026-10-23: Datei neu angelegt (Rechtsstand aus Verordnung 2024/996).

@@ -17,7 +17,7 @@ quellen:
 - {id: 'quelle:ellsaesser-koerperpflegekunde'}
 - {id: quelle:springer-lexikon-kosmetik, fundstelle: "Stichwort „Methylisothiazolinone“"}
 status: entwurf
-aktualisiert: '2026-10-28'
+aktualisiert: '2026-12-02'
 ---
 Stand: 2026-10-26 (Rechtsstand am Konsolidierungstext vom 18.05.2026 geprüft). Impact: hoch (Rechtsstand recherchiert; Wirksamkeit und Toxikologie nicht). Herkunft: Ellsässer (2020) Kap. 14 plus Websuche am 2026-10-25. **Rechtsstand am konsolidierten Text VO 1223/2009 vom 18.05.2026 geprüft (EUR-Lex-PDF). Toxikologie und Wirksamkeit nicht.**
 
@@ -48,6 +48,7 @@ Verordnung (EG) Nr. 1223/2009, Amtsblatt L 342 vom 22.12.2009 (Ursprungsfassung,
 Ellsässer S. (2020) Kap. 13–14, https://doi.org/10.1007/978-3-662-60000-9; cosingchecker.com (Annex-Spiegel, abgerufen 2026-10-25); cosmeticobs.com (Verordnungsberichte); cosmeservice.com (2022); Exponent (2022); AICIS EVA00112 (2022); ecomundo.eu / HBW (2017); cosmileeurope.eu.
 
 ## Änderungslog (neueste oben)
+- 2026-12-02: Bevölkerungsbezogene Epikutantestung (Odense, Dänemark, 382 Erwachsene um 43 Jahre, Europäische Standardreihe): Kontaktallergie bei 32 %, allergisches Kontaktekzem bei 17,5 %, Frauen häufiger. Benzisothiazolinon war mit 9,2 % das zweithäufigste Allergen nach Nickel; Konservierungsstoffe als Gruppe mit 20 % klinischer Relevanz. Benzisothiazolinon (BIT) ist nicht Gegenstand dieser Datei (MI, MCI/MI); sein EU-Rechtsstand wurde in diesem Lauf nicht geprüft. Starker Hinweis auf die Bedeutung der Isothiazolinone als Gruppe, Querschnittsdaten aus einer Kohorte. [Wahrscheinlich] Contact Dermatitis 2026, PMID 43108578, doi:10.1111/cod.70292.
 - 2026-10-26: Rechtsstand gegen konsolidierte Fassung VO 1223/2009 (18.05.2026) geprüft.
 - 2026-10-26: Ursprungsfassung VO 1223/2009 (Amtsblatt 22.12.2009) als Ausgangsstand geprüft.
 - 2026-10-25: Rechtsstand gegen Verordnungs-/Richtlinientext bzw. SCCS-PDF nachgeprüft (siehe Rechtsstand).
