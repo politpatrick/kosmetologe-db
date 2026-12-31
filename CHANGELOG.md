@@ -5,6 +5,21 @@
 - Neu: `wirkstoff:glyoxylsaeure` (Impact hoch) nach SCCS-Vorabgutachten SCCS/1691/26
 - Änderungslog in elf Wirkstoffdateien (u. a. Retinal, Niacinamid, Urea, Exosomen, Parabene); Bericht `berichte/recherche/2026-12-31.md`
 
+## 2026-12-31 – Wöchentliche Prüfung (5 Einträge, Nachholung)
+- Die Prüfung vom 2026-12-16 war nur lokal committet und nie als Pull Request veröffentlicht. Sie wird hier übernommen.
+- Alle fünf Einträge am 2026-12-31 erneut gegen die Originale und die amtlichen Texte (gesetze-im-internet.de, EUR-Lex)
+  geprüft, mit demselben Ergebnis; `geprueft_am` und `aktualisiert` auf 2026-12-31 gesetzt
+
+## 2026-12-16 – Wöchentliche Prüfung (5 Einträge)
+- `recht:taetowiermittel` am Text der TätoV und der VO (EU) 2020/2081 geprüft und auf `geprueft` gesetzt: REACH-Abschnitt
+  neu gefasst (Geltungsbereich inkl. Microblading, Grenzwerte, Übergang für Pigment Blue 15:3/Green 7, Kennzeichnung,
+  Informationspflicht, Ausnahmen); unbelegte Angabe zur Vollzugsbehörde entfernt und als offener Punkt vermerkt
+- `formulierung:shampoo`, `formulierung:sonnenschutz-mineralisch`, `haut:candidose`, `haut:cellulite` gegen die Originale
+  (Ellsässer, Tadros, Herrmann/Trinkkeller) geprüft und auf `geprueft` gesetzt
+- Korrigiert/ergänzt: pH-Empfehlung beim Shampoo als eigene Folgerung markiert, Trockenshampoo und Babyshampoo präzisiert;
+  Lipödem-Stadien, Ursachen und Grenzen der Behandlung ergänzt; Begriffshinweis „Cellulitis“
+- Querverweise ergänzt (Cellulite → Coffein, Kryolipolyse; Candidose → Ketoconazol)
+
 ## 2026-11-16 – Wöchentliche Prüfung (15 Einträge)
 - `begriff:komedogenitaet`, `begriff:konditionierungsmittel`, `begriff:mizelle`, `begriff:praxishygiene`,
   `begriff:saeureschutzmantel` gegen die Originale (Ellsässer, Herrmann/Trinkkeller, Tadros, Springer) geprüft und auf `geprueft` gesetzt
